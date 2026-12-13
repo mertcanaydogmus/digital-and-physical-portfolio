@@ -1,10 +1,13 @@
-# General portfolio
+# Digital and physical portfolio
 
-Combined static portfolio based on portfolio.github.
+Static portfolio of Mertcan Aydoğmuş: digital experiences and industrial design projects. It is published with GitHub Pages from `main`; no build step is needed.
 
-- UX/UI Design: Commencium, teddy, Metuvation, UX Case Study.
-- Industrial Design: XFLARE, HARMA E-BRT, Mobile Infirmary, ProDesign, Maffilato, Wardrobe.
-- Physical case studies use a white background.
-- Original source folders remain unchanged.
+- `index.html`: home page with About, the two project categories and Contact.
+- `resume.html`: the full resume.
+- UX/UI design: `luxbrew.html`, `commencium.html`, `four-six.html`, `teddy.html`, `metuvation.html`, `fintech.html`.
+- Industrial design: `xflare.html`, `harma.html`, `espresso.html`, `sigma-wardrobe.html`, `mobile-infirmary.html`, `prodesign.html`.
+- `about.html`, `projects.html`: redirects that keep older links working.
 
-Open index.html locally, or serve this folder with any static web server. For GitHub Pages, upload the contents of this folder (including .nojekyll and assets) to the publishing root. All site paths are relative, so repository subpaths are supported.
+Industrial design pages show lighter copies of large images (`assets/physical/web`); enlarging an image opens the original.
+
+Keep the `assets` folder structure and the `.nojekyll` file when uploading.

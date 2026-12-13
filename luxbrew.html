@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en" style="--glow:#2f7d6d">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="LuxBrew — luxury coffee maker app, a Revolut design home task. Case study by Mertcan Aydoğmuş.">
+<title>LuxBrew — Mertcan Aydoğmuş</title>
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/poppins-300.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="case-original.css">
+<link rel="stylesheet" href="case.css">
+<script src="main.js" defer></script>
+<script src="fx.js" defer></script>
+<script src="case.js" defer></script>
+</head>
+<body class="restored slides-case" style="--accent:#173f3a">
+<div class="backdrop" aria-hidden="true"><canvas id="fx"></canvas></div>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav-wrap">
+  <nav class="nav glass" aria-label="Main navigation">
+    <a class="wordmark" href="index.html">MERTCAN AYDOĞMUŞ</a>
+    <div class="nav-links">
+      <a href="index.html#about">About</a>
+      <a href="index.html#work" aria-current="page">Work</a>
+      <a href="resume.html">Resume</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="case-top">
+    <div class="case-head">
+      <a class="case-back" href="index.html#work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>All projects</a>
+      <p class="case-num">07</p>
+      <div class="case-title"><h1>LuxBrew</h1></div>
+      <p class="case-sub">Luxury Coffee Maker App</p>
+      <div class="case-info glass"><p>Revolut — Design home task<br>Mobile Task 3 · Individual project</p></div>
+    </div>
+    <div class="case-art glass"><img src="assets/luxbrew/phone-revised.webp" width="1740" height="1800" alt="LuxBrew home screen on a phone held in a hand"></div>
+  </section>
+
+  <div class="case-wrap">
+    <nav class="case-nav glass" aria-label="Case study sections">
+      <a href="#brief">Brief &amp; Problem</a>
+      <a href="#benchmarking">Benchmarking</a>
+      <a href="#literature">Literature Research</a>
+      <a href="#users">User Group &amp; Journey</a>
+      <a href="#ia">Information Architecture</a>
+      <a href="#system">Design System</a>
+      <a href="#wireframes">Wireframes</a>
+      <a href="#first">First Iteration</a>
+      <a href="#final">Final Frames</a>
+      <a href="#next">Next Steps</a>
+    </nav>
+
+    <div class="case-body">
+      <section class="case-section" id="brief">
+        <h2>Brief &amp; Problem</h2>
+        <div class="brief-pair">
+          <div class="brief-card is-dark">
+            <h3>Brief</h3>
+            <p>Design a mobile app for LuxBrew, a luxury coffee maker brand, that lets users control every part of their brewing from their phone.</p>
+          </div>
+          <div class="brief-card">
+            <h3>Problem</h3>
+            <p>Busy coffee lovers struggle to recreate their ideal cup. Three things get in the way:</p>
+            <ul class="tags"><li>Unclear machine readiness</li><li>Unexpected maintenance</li><li>Limited feedback on results</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="benchmarking">
+        <h2>Benchmarking</h2>
+        <p class="case-lede">What three connected-device apps get right, where they fall short, and what LuxBrew takes from each.</p>
+        <div class="bench-grid">
+          <a class="bench" href="assets/luxbrew/bench-1.png" data-zoom aria-label="La Marzocco benchmark — enlarge">
+            <img src="assets/luxbrew/b-marzocco.png" width="358" height="326" alt="La Marzocco app screens" loading="lazy">
+            <strong>La Marzocco</strong>
+            <span class="plus">Precise control and scheduled power-on</span>
+            <span class="minus">Dated visuals, technical language</span>
+            <span class="take">Keep advanced functions easy to use</span>
+          </a>
+          <a class="bench" href="assets/luxbrew/bench-2.png" data-zoom aria-label="JURA benchmark — enlarge">
+            <img src="assets/luxbrew/b-jura.png" width="454" height="428" alt="JURA J.O.E. app screens" loading="lazy">
+            <strong>JURA J.O.E.</strong>
+            <span class="plus">Drink images, clear maintenance guidance</span>
+            <span class="minus">Dense tiles with equal emphasis</span>
+            <span class="take">Keep everyday actions simple</span>
+          </a>
+          <a class="bench" href="assets/luxbrew/bench-3.png" data-zoom aria-label="Tesla benchmark — enlarge">
+            <img src="assets/luxbrew/b-tesla.png" width="392" height="404" alt="Tesla app screens" loading="lazy">
+            <strong>Tesla</strong>
+            <span class="plus">The product anchors the whole app</span>
+            <span class="minus">Secondary features hidden in menus</span>
+            <span class="take">Link the user and the machine visually</span>
+          </a>
+        </div>
+        <div class="wide-grid">
+          <a class="wide" href="assets/luxbrew/bench-4.png" data-zoom aria-label="Revolut benchmark — enlarge">
+            <img src="assets/luxbrew/b-revolut.png" width="513" height="360" alt="Revolut app screens" loading="lazy">
+            <span><strong>Revolut</strong>Visual language, interaction patterns and information hierarchy.</span>
+          </a>
+          <a class="wide" href="assets/luxbrew/bench-5.png" data-zoom aria-label="Pinterest and Dribbble examples — enlarge">
+            <img src="assets/luxbrew/b-refs.png" width="497" height="297" alt="Coffee app concepts from Pinterest and Dribbble" loading="lazy">
+            <span><strong>Pinterest &amp; Dribbble</strong>Visual styles, product presentation and controls.</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="case-section" id="literature">
+        <h2>Literature Research</h2>
+        <div class="insights">
+          <div><h3>Show system status</h3><p>Make connection, readiness and brewing progress clear at all times.</p><small>Harley, 2018</small></div>
+          <div><h3>Disclose progressively</h3><p>Keep daily brewing simple; leave detailed controls one step away.</p><small>Nielsen, 2006</small></div>
+          <div><h3>Make data readable</h3><p>Use clear scales, units and consistent layouts in brewing charts.</p><small>Heer &amp; Bostock, 2010</small></div>
+          <div><h3>Recognition over recall</h3><p>Saved recipes and summaries, so no setting has to be remembered.</p><small>Budiu, 2024</small></div>
+        </div>
+        <div class="wide-grid">
+          <a class="wide" href="assets/luxbrew/lit-2.png" data-zoom aria-label="Espresso extraction graph — enlarge">
+            <img class="whole" src="assets/luxbrew/l-graph.png" width="520" height="285" alt="Espresso shot profile chart" loading="lazy">
+            <span><strong>Extraction graph</strong>Pressure, flow, temperature and yield over time help users compare shots.</span>
+          </a>
+          <a class="wide" href="assets/luxbrew/lit-3.png" data-zoom aria-label="Coffee culture — enlarge">
+            <img src="assets/luxbrew/l-culture.png" width="970" height="532" alt="Friends sharing coffee at a table" loading="lazy">
+            <span><strong>Coffee culture</strong>Coffee is a shared ritual; small, warm messages can bring that into the app.</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="case-section" id="users">
+        <h2>User Group &amp; Journey</h2>
+        <div class="persona">
+          <img src="assets/luxbrew/u-photo.png" width="882" height="587" alt="A woman making coffee at home in the morning" loading="lazy">
+          <dl>
+            <div><dt>Who</dt><dd>Professionals aged 30–40 who love specialty coffee and good equipment.</dd></div>
+            <div><dt>Habits</dt><dd>Coffee is a daily ritual. They compare results and like clear charts.</dd></div>
+            <div><dt>Needs</dt><dd>Saved recipes, scheduling, and a clear view of the machine.</dd></div>
+          </dl>
+        </div>
+        <h3 class="sub">Emma’s morning, and how LuxBrew helps</h3>
+        <ol class="journey">
+          <li><strong>Wake up</strong><em>Impatient</em><span>A machine that is already warm</span></li>
+          <li><strong>Get ready</strong><em>Frustrated</em><span>Early notice of maintenance</span></li>
+          <li><strong>Adjust</strong><em>Uncertain</em><span>Clear brewing controls</span></li>
+          <li><strong>Brew</strong><em>Rushed</em><span>Predictable timing</span></li>
+          <li><strong>Taste</strong><em>Dissatisfied</em><span>Insights that make sense</span></li>
+          <li><strong>Finish</strong><em>Encouraged</em><span>Repeatable results</span></li>
+        </ol>
+        <a class="more" href="assets/luxbrew/journey.png" data-zoom aria-label="User journey map — enlarge">View the full journey map</a>
+      </section>
+
+      <section class="case-section" id="ia">
+        <h2>Information Architecture</h2>
+        <div class="ia">
+          <div><h3>Home</h3><ul><li>My Machine</li><li>Quick Coffee</li><li>Maintenance</li></ul></div>
+          <div><h3>Coffee Log</h3><ul><li>Coffee History</li><li>Brew Details</li><li>Extraction Graph</li></ul></div>
+          <div><h3>Shop</h3><ul><li>Coffee Beans</li><li>Grinders</li><li>My Orders</li></ul></div>
+          <div><h3>Brew</h3><ul><li>Select Drink</li><li>Customize</li><li>Schedule</li></ul></div>
+        </div>
+        <a class="more" href="assets/luxbrew/info-arch.png" data-zoom aria-label="Information architecture — enlarge">View the full map</a>
+      </section>
+
+      <section class="case-section" id="system">
+        <h2>Design System</h2>
+        <div class="system">
+          <div class="swatches" aria-label="Colours">
+            <span style="background:#173f3a">Green<small>#173F3A</small></span>
+            <span style="background:#c46a1a">Copper<small>#C46A1A</small></span>
+            <span style="background:#070707">Black<small>#070707</small></span>
+            <span style="background:#6f6f74">Neutral<small>#8E8E93</small></span>
+          </div>
+          <div class="type"><b>Aa</b><span><strong>SF Pro</strong>One family for headlines, body and labels.</span></div>
+          <figure class="navbars"><img src="assets/luxbrew/navbar.png" width="375" height="276" alt="Split tab bar in its Home, My Brews and Shop states, with a separate Brew button" loading="lazy"><figcaption><strong>Split tab bar, after the revision</strong>Only the active tab shows its label, and Brew never moves.</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="case-section" id="wireframes">
+        <h2>Wireframes</h2>
+        <div class="wires">
+          <a class="wire" href="assets/luxbrew/wire-1.png" data-zoom aria-label="Wireframe sketches — enlarge"><img src="assets/luxbrew/w-sketch.png" width="1880" height="710" alt="Hand-drawn sketches of six LuxBrew screens" loading="lazy"><span><strong>Sketches</strong>Pairing a machine, customizing a coffee and reviewing past brews.</span></a>
+          <div class="steps">
+            <p class="steps-title"><strong>Home, step by step</strong>The same screen, from structure to the first full design.</p>
+            <ol>
+              <li><a href="assets/luxbrew/w-step-1.png" data-zoom aria-label="Grey box wireframe — enlarge"><img src="assets/luxbrew/w-step-1.png" width="225" height="721" alt="Home as a grey box wireframe" loading="lazy"></a><span><strong>1. Structure</strong>Grey boxes set the order of the content.</span></li>
+              <li><a href="assets/luxbrew/w-step-2.png" data-zoom aria-label="Machine first — enlarge"><img src="assets/luxbrew/w-step-2.png" width="225" height="463" alt="Home with the machine and supply levels" loading="lazy"></a><span><strong>2. Machine</strong>The machine and its supply levels come in.</span></li>
+              <li><a href="assets/luxbrew/f-home-off.png" data-zoom aria-label="First full design — enlarge"><img src="assets/luxbrew/f-home-off.png" width="375" height="998" alt="Home with quick coffees, recipes and machine status" loading="lazy"></a><span><strong>3. Full screen</strong>Quick coffees, recipes and upkeep complete it.</span></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="first">
+        <h2>First Iteration <span class="badge">Without AI</span></h2>
+        <p class="case-lede">The task did not allow AI, so I designed all of these screens entirely myself.</p>
+        <div class="screen-grid is-light">
+          <a href="assets/luxbrew/f-home-off.png" data-zoom aria-label="Home, machine off, first iteration — enlarge"><img src="assets/luxbrew/f-home-off.png" width="375" height="998" alt="First Home screen with an On/Off button" loading="lazy"><span><strong>Home, machine off</strong>The machine, its supplies and quick coffees at a glance.</span></a>
+          <a href="assets/luxbrew/f-home.png" data-zoom aria-label="Home, machine ready, first iteration — enlarge"><img src="assets/luxbrew/f-home.png" width="375" height="998" alt="First Home screen with a Brew button" loading="lazy"><span><strong>Home, machine ready</strong>On/Off turns into Brew once the machine is warm.</span></a>
+          <a href="assets/luxbrew/f-connect.png" data-zoom aria-label="Connect, first iteration — enlarge"><img src="assets/luxbrew/f-connect.png" width="375" height="840" alt="First screen asking to connect a machine" loading="lazy"><span><strong>Connect</strong>A clear starting point before a machine is added.</span></a>
+          <a href="assets/luxbrew/f-find.png" data-zoom aria-label="Find my machine, first iteration — enlarge"><img src="assets/luxbrew/f-find.png" width="375" height="840" alt="First machine pairing screen" loading="lazy"><span><strong>Find my machine</strong>A marked image shows which button to press.</span></a>
+          <a href="assets/luxbrew/f-brew.png" data-zoom aria-label="Brew, first iteration — enlarge"><img src="assets/luxbrew/f-brew.png" width="375" height="840" alt="First Brew screen" loading="lazy"><span><strong>Brew</strong>Familiar cup sizes, with grinder settings one tap away.</span></a>
+          <a href="assets/luxbrew/f-mybrews.png" data-zoom aria-label="My Brews, first iteration — enlarge"><img src="assets/luxbrew/f-mybrews.png" width="375" height="840" alt="First My Brews screen" loading="lazy"><span><strong>My Brews</strong>Past coffees grouped by day, ready to brew again.</span></a>
+          <a href="assets/luxbrew/f-details.png" data-zoom aria-label="Brew details, first iteration — enlarge"><img src="assets/luxbrew/f-details.png" width="375" height="840" alt="First Brew details screen" loading="lazy"><span><strong>Brew details</strong>A shot profile, a suggestion and taste feedback.</span></a>
+          <a href="assets/luxbrew/f-shop.png" data-zoom aria-label="Shop, first iteration — enlarge"><img src="assets/luxbrew/f-shop.png" width="375" height="840" alt="First Shop screen" loading="lazy"><span><strong>Shop</strong>Beans and accessories, with a featured collection.</span></a>
+        </div>
+        <p class="notes">See my annotated frames: <a href="assets/luxbrew/final-home.png" data-zoom aria-label="Annotated Home frames — enlarge">Home</a> <a href="assets/luxbrew/final-sync.png" data-zoom aria-label="Annotated connection frames — enlarge">Connection</a> <a href="assets/luxbrew/final-brew.png" data-zoom aria-label="Annotated Brew and My Brews frames — enlarge">Brew &amp; My Brews</a> <a href="assets/luxbrew/final-shop.png" data-zoom aria-label="Annotated Shop frame — enlarge">Shop</a></p>
+      </section>
+
+      <section class="case-section" id="final">
+        <h2>Final Frames <span class="badge is-ai">With AI</span></h2>
+        <p class="case-lede">After the case study was finished, I went back and revised the screens with AI. One type family, colour tokens and an 8-pt grid, with a split tab bar: three tabs in one pill and Brew on its own beside it.</p>
+        <div class="screen-grid">
+          <a href="assets/luxbrew/r-home.png" data-zoom aria-label="Home — enlarge"><img src="assets/luxbrew/r-home.png" width="375" height="1084" alt="Home screen" loading="lazy"><span><strong>Home</strong>Your usual coffee first, with one-tap Brew now; supplies as ring gauges.</span></a>
+          <a href="assets/luxbrew/r-brew.png" data-zoom aria-label="Brew — enlarge"><img src="assets/luxbrew/r-brew.png" width="375" height="870" alt="Brew screen" loading="lazy"><span><strong>Brew</strong>A focused flow; all settings in one card, the main action in the thumb zone.</span></a>
+          <a href="assets/luxbrew/r-mybrews.png" data-zoom aria-label="My Brews — enlarge"><img src="assets/luxbrew/r-mybrews.png" width="375" height="812" alt="My Brews screen" loading="lazy"><span><strong>My Brews</strong>A weekly summary, filters and one-tap re-brew on each row.</span></a>
+          <a href="assets/luxbrew/r-details.png" data-zoom aria-label="Brew details — enlarge"><img src="assets/luxbrew/r-details.png" width="375" height="1018" alt="Brew details screen" loading="lazy"><span><strong>Brew details</strong>Shot profile, key metrics and an AI tip you can apply.</span></a>
+          <a href="assets/luxbrew/r-shop.png" data-zoom aria-label="Shop — enlarge"><img src="assets/luxbrew/r-shop.png" width="375" height="1102" alt="Shop screen" loading="lazy"><span><strong>Shop</strong>Beans and accessories, a featured collection and flavour tags.</span></a>
+          <a href="assets/luxbrew/r-pairing.png" data-zoom aria-label="Pairing — enlarge"><img src="assets/luxbrew/r-pairing.png" width="375" height="812" alt="Machine pairing screen" loading="lazy"><span><strong>Pairing</strong>A step indicator and a press-and-hold callout on the machine.</span></a>
+          <a href="assets/luxbrew/r-empty.png" data-zoom aria-label="Home without a machine — enlarge"><img src="assets/luxbrew/r-empty.png" width="375" height="812" alt="Home screen before a machine is connected" loading="lazy"><span><strong>No machine yet</strong>A clear Connect machine prompt and what you can do.</span></a>
+        </div>
+      </section>
+
+      <section class="case-section" id="next">
+        <h2>Next Steps</h2>
+        <div class="insights">
+          <div><h3>Motion</h3><p>Animate pairing, brewing progress and status changes.</p></div>
+          <div><h3>Supporting flows</h3><p>Scheduling, confirmation and maintenance guidance.</p></div>
+          <div><h3>Edge cases</h3><p>Disconnected machine, missing cup, low ingredients.</p></div>
+          <div><h3>Usability tests</h3><p>Refine navigation, controls and insights with users.</p></div>
+        </div>
+        <a class="related glass-light" href="four-six.html">
+          <img src="assets/four-six/phone.webp" width="1740" height="1800" alt="" loading="lazy">
+          <span><small>Also for coffee</small><strong>4:6 — a V60 brewing app I built for myself</strong></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+      </section>
+    </div>
+  </div>
+
+  <nav class="case-pager" aria-label="Project navigation">
+    <a class="glass" href="prodesign.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>Stand Designs for ProDesign</a>
+    <a class="glass" href="commencium.html">Commencium<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+  </nav>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Mertcan Aydoğmuş</p>
+  <a href="#main">Back to top ↑</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" style="--glow:#2a5cff">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="4:6 — a V60 brewing app built around Tetsu Kasuya’s 4:6 method. Side project by Mertcan Aydoğmuş.">
+<title>4:6 — Mertcan Aydoğmuş</title>
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/poppins-300.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="case-original.css">
+<link rel="stylesheet" href="case.css">
+<script src="main.js" defer></script>
+<script src="fx.js" defer></script>
+<script src="case.js" defer></script>
+</head>
+<body class="restored slides-case" style="--accent:#1f55f5">
+<div class="backdrop" aria-hidden="true"><canvas id="fx"></canvas></div>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav-wrap">
+  <nav class="nav glass" aria-label="Main navigation">
+    <a class="wordmark" href="index.html">MERTCAN AYDOĞMUŞ</a>
+    <div class="nav-links">
+      <a href="index.html#about">About</a>
+      <a href="index.html#work" aria-current="page">Work</a>
+      <a href="resume.html">Resume</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="case-top">
+    <div class="case-head">
+      <a class="case-back" href="index.html#work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>All projects</a>
+      <p class="case-num">09</p>
+      <div class="case-title"><h1>4:6</h1></div>
+      <p class="case-sub">V60 Brewing App · Side Project</p>
+      <div class="case-info glass"><p>Built around Tetsu Kasuya’s 4:6 method<br>Designed and built with AI</p></div>
+      <a class="btn btn-primary case-cta" href="https://four-six-coffee.fuzzy-poppy-8945.chatgpt.site/" target="_blank" rel="noopener noreferrer">Try the app
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div>
+    <div class="case-art glass"><img src="assets/four-six/phone.webp" width="1740" height="1800" alt="4:6 pour plan screen on a phone held in a hand"></div>
+  </section>
+
+  <div class="case-wrap">
+    <nav class="case-nav glass" aria-label="Case study sections">
+      <a href="#overview">Overview</a>
+      <a href="#video">Walkthrough</a>
+      <a href="#screens">Screens</a>
+      <a href="#publishing">Publishing</a>
+    </nav>
+
+    <div class="case-body">
+      <section class="case-section" id="overview">
+        <h2>Overview</h2>
+        <div class="four-six-intro">
+          <div>
+            <h3>The problem</h3>
+            <p>I enjoy brewing V60 with the 4:6 method, but working out the percentages for every pour was tedious — and every ratio gives a different recipe. After brewing, I also forgot which ratio and grind size I had used.</p>
+          </div>
+          <div>
+            <h3>The app</h3>
+            <p>4:6 calculates the pour plan from your coffee dose, taste and strength, then guides you pour by pour with a timer: what to do now and what comes next. Finished brews can be saved with a rating, the beans and the grind setting.</p>
+          </div>
+          <div>
+            <h3>How I built it</h3>
+            <p>Instead of starting in Figma, I worked directly with AI: we discussed the problem and the brewing flow first, then I shaped the design inside the working app, reviewing and giving feedback as it developed.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="video">
+        <h2>Walkthrough</h2>
+        <p class="case-lede">A short demo of the app while brewing with a V60, and how I built it.</p>
+        <div class="video-frame">
+          <a class="video-cover" href="assets/four-six/walkthrough.mp4" data-video aria-label="Play the 4:6 walkthrough, 1 minute 32 seconds">
+            <span class="video-text"><strong>4:6 walkthrough</strong><small>1:32</small></span>
+            <img src="assets/four-six/phone.webp" width="1740" height="1800" alt="">
+            <span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="case-section" id="screens">
+        <h2>Screens</h2>
+        <div class="phone-row">
+          <figure><img src="assets/four-six/onboarding.png" width="807" height="1743" alt="Onboarding: Meet the 4:6 method" loading="lazy"><figcaption><strong>Onboarding</strong>A short introduction to the 4:6 method.</figcaption></figure>
+          <figure><img src="assets/four-six/plan.png" width="807" height="1743" alt="Pour plan with taste balance and strength controls" loading="lazy"><figcaption><strong>Pour plan</strong>Set the dose, taste and strength; the pours are calculated for you.</figcaption></figure>
+          <figure><img src="assets/four-six/brew.png" width="807" height="1743" alt="Brewing guide with a pour timer" loading="lazy"><figcaption><strong>Brewing guide</strong>One pour at a time, with a timer and the next step.</figcaption></figure>
+        </div>
+        <a class="btn btn-primary case-cta" href="https://four-six-coffee.fuzzy-poppy-8945.chatgpt.site/" target="_blank" rel="noopener noreferrer">Try the app
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </section>
+
+      <section class="case-section" id="publishing">
+        <h2>Publishing</h2>
+        <p class="case-lede">I wanted 4:6 on my phone, not only in a design file. Getting it there became a project of its own.</p>
+        <ol class="release">
+          <li class="done"><span class="state">Live</span><h3>Web</h3><p>The app runs in the browser, so anyone can open it on a phone without installing anything.</p></li>
+          <li class="part"><span class="state">Written, not built</span><h3>iPhone</h3><p>There is a native SwiftUI version. Building and signing it needs Xcode on a Mac, and I work on Windows, so it has not run on an iPhone yet.</p></li>
+          <li class="part"><span class="state">1.0.0 built</span><h3>Android</h3><p>I wrapped the web app with Capacitor. It works offline, vibrates at each pour, keeps the screen awake and handles the back button.</p></li>
+          <li><span class="state">Next</span><h3>Google Play</h3><p>The privacy policy is written. A signed release comes next. New personal developer accounts also need a closed test with 12 people for 14 days.</p></li>
+        </ol>
+        <p class="lesson"><strong>What I learned</strong>A working app is only part of a release. Icons, privacy, system gestures and store rules need design decisions too.</p>
+      </section>
+    </div>
+  </div>
+
+  <nav class="case-pager" aria-label="Project navigation">
+    <a class="glass" href="commencium.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>Commencium</a>
+    <a class="glass" href="teddy.html">teddy<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+  </nav>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Mertcan Aydoğmuş</p>
+  <a href="#main">Back to top ↑</a>
+</footer>
+</body>
+</html>
