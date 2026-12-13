@@ -68,7 +68,7 @@ html:has(.physical .product-case) { scroll-padding-top: 0; }   /* the sections c
 .physical .study-gallery:not(.one) .study-image > a { display: block; position: relative; box-sizing: border-box; width: 100%; height: auto; min-height: 0;
   aspect-ratio: var(--tile, 3 / 2); padding: 0; overflow: hidden; border: 1px solid #e3e7ef; border-radius: 14px; background: #fff; }
 .physical .study-gallery:not(.one) .study-image > a > img { position: absolute; inset: 0; box-sizing: border-box; width: 100%; height: 100%; max-width: none; max-height: none;
-  aspect-ratio: auto; margin: 0; padding: 4%; object-fit: contain; border-radius: 0; transition: transform .6s var(--ease); }
+  aspect-ratio: auto var(--wh); margin: 0; padding: 4%; object-fit: contain; border-radius: 0; transition: transform .6s var(--ease); }
 .physical .study-gallery:not(.one) :is(.render, .photo) > a { border: 0; background: #e9edf3; }
 .physical .study-gallery:not(.one) :is(.render, .photo) > a > img { padding: 0; object-fit: cover; }
 .physical .study-gallery:not(.one) :is(.render, .photo) > a:hover > img { transform: scale(1.025); }
@@ -140,7 +140,7 @@ html:has(.physical .product-case) { scroll-padding-top: 0; }   /* the sections c
   .physical .sigma-case .sigma-cmf-board .sigma-thumbnails .study-image > a { height: auto; }
 }
 .espresso-case .study-gallery + .detail-grid { margin-top: 22px; }
-.physical #mockups .study-image.photo > a > img { aspect-ratio: auto; max-height: none; object-fit: cover; }
+.physical #mockups .study-image.photo > a > img { aspect-ratio: auto var(--wh); max-height: none; object-fit: cover; }
 .physical :is(#deployment, #scenario) .scenario-steps img { aspect-ratio: 1.5; object-fit: cover; }
 @media (max-width: 760px) {
   .physical .study-gallery { gap: 22px 16px; }
@@ -196,7 +196,7 @@ html:has(.physical .product-case) { scroll-padding-top: 0; }   /* the sections c
   .physical .case-body .icon-grid:has(> li:nth-child(3):last-child) { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .physical .case-body .icon-grid:has(> li:nth-child(3):last-child) li { flex-direction: row; gap: 14px; }
 }
-.physical .harma-case #scenarios .scene img { aspect-ratio: auto; max-height: none; object-fit: contain; }
+.physical .harma-case #scenarios .scene img { aspect-ratio: auto var(--wh); max-height: none; object-fit: contain; }
 @media (max-width: 760px) { .physical .harma-case #route .study-image { max-width: 270px; } }
 /* XFLARE short notes */
 .physical .case-body .icon-grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -232,7 +232,7 @@ html:has(.physical .product-case) { scroll-padding-top: 0; }   /* the sections c
 .physical .xflare-case .initial-transition { gap: 8px; }
 .physical .xflare-case .initial-transition img { height: 112px; }
 .physical .xflare-case .initial-mockups { gap: 12px; margin-top: 0; }
-.physical .xflare-case .initial-mockups img { height: 196px; aspect-ratio: auto; }
+.physical .xflare-case .initial-mockups img { height: 196px; aspect-ratio: auto var(--wh); }
 .physical .xflare-case #scenario .scenario-steps { gap: 0 18px; }
 .physical .xflare-case #scenario .scenario-steps figure a { position: relative; display: block; }
 .physical .xflare-case #scenario .scenario-steps img { display: block; width: 100%; max-width: none; }
@@ -294,7 +294,7 @@ html:has(.physical .product-case) { scroll-padding-top: 0; }   /* the sections c
 .physical .infirmary-case .detail-block { margin-top: 0; }
 .physical .infirmary-case #development .study-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 0; --tile: 4 / 3; }
 .physical .infirmary-case #development .study-gallery.mock { margin-top: 20px; }
-.physical .infirmary-case #development .mock .photo > a > img { aspect-ratio: auto; max-height: none; }
+.physical .infirmary-case #development .mock .photo > a > img { aspect-ratio: auto var(--wh); max-height: none; }
 .physical .infirmary-case :is(#details, #prototype) .study-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 16px; margin: 0; --tile: 3 / 2; }
 .physical .infirmary-case #equipment .study-gallery { margin: 0; }
 .physical .infirmary-case .zones li:nth-child(1) .ico { color: #55760c; background: #eef5dc; }

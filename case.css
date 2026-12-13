@@ -228,3 +228,5 @@ body .case-body .case-section { margin: 0 0 28px; padding: clamp(24px, 3.4vw, 48
   .case-pager { flex-direction: column; }
   .case-pager a { justify-content: center; }
 }
+/* Keep the space of pictures that have not loaded yet */
+:where(img[style*='--wh']) { aspect-ratio: auto var(--wh); }
